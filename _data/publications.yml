@@ -11,6 +11,11 @@
       url: https://arxiv.org/abs/2610.09857
     - label: Project page
       url: https://mild-web.github.io/
+  coverage:
+    - outlet: 3DCV
+      label: 作者供稿
+      description: "Author article about MILD and AprilVINS on 3DCV"
+      url: "https://mp.weixin.qq.com/s?__biz=MzkyMTUwMTU5Mg==&mid=2247541741&idx=1&sn=ab301b81bdcf2350c8d5b5704b149ae6"
 
 - id: nidar
   label: NIDAR
@@ -25,6 +30,15 @@
       url: https://arxiv.org/abs/2609.36878
     - label: Project page
       url: https://nidar-web.github.io/
+  coverage:
+    - outlet: 计算机视觉life
+      label: 项目介绍
+      description: "NIDAR overview on 计算机视觉life"
+      url: "https://mp.weixin.qq.com/s?__biz=MzIxOTczOTM4NA==&mid=2247624569&idx=1&sn=5e7698b79143259282fb1107f3a942f6"
+    - outlet: 深蓝AI
+      label: 技术解读
+      description: "NIDAR explainer on 深蓝AI"
+      url: "https://mp.weixin.qq.com/s/6dnaVuGbEZC3XdaC9g9AnQ"
 
 - id: ultra-fusion
   label: Ultra-Fusion
@@ -39,6 +53,19 @@
       url: https://arxiv.org/abs/2606.21223
     - label: Code
       url: https://github.com/sjtuyinjie/Ultra-Fusion/
+  coverage:
+    - outlet: 深蓝AI
+      label: 技术解读
+      description: "Ultra-Fusion explainer on 深蓝AI"
+      url: "https://mp.weixin.qq.com/s?__biz=MzY4NjA5NTgyMQ==&mid=2247602292&idx=1&sn=328c4399c7ac9a07fea2818c547e438f"
+    - outlet: 搜狐
+      label: 系统介绍
+      description: "Overview of Ultra-Fusion by SD科技制造 on Sohu"
+      url: "https://www.sohu.com/a/1041078689_121124366"
+    - outlet: 搜狐
+      label: 传感器适配指南
+      description: "Guide to integrating sensors with Ultra-Fusion by SD科技制造 on Sohu"
+      url: "https://www.sohu.com/a/1044506979_121124366"
 
 - id: apgc-lviw
   label: APGC-LVIW
@@ -67,6 +94,16 @@
       url: https://github.com/sjtuyinjie/Ground-Fusion2
     - label: Dataset
       url: https://github.com/sjtuyinjie/M3DGR
+  equal_contributors: [Deteng Zhang, Junjie Zhang]
+  coverage:
+    - outlet: 计算机视觉life
+      label: 受邀分享预告
+      description: "Announcement of my invited talk on Ground-Fusion++ and M3DGR"
+      url: "https://mp.weixin.qq.com/s?__biz=MzIxOTczOTM4NA==&mid=2247621462&idx=2&sn=ce0d57570d0471d26355f139952bb6a2"
+    - outlet: 搜狐
+      label: 基准介绍
+      description: "M3DGR benchmark and Ground-Fusion++ overview by SD科技制造 on Sohu"
+      url: "https://www.sohu.com/a/914928370_121124366"
 
 - id: eight-legged-robot
   label: Eight-legged bionic robot

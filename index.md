@@ -34,12 +34,19 @@ I am actively seeking robotics research and engineering roles, PhD opportunities
 {% if paper.image %}<a class="publication__media" href="{{ paper.url }}" aria-label="Read {{ paper.title }}"><img src="{{ site.url }}{{ site.baseurl }}/{{ paper.image }}" alt="{{ paper.image_alt }}" loading="lazy" decoding="async"></a>{% endif %}
 <div class="publication__content">
 <h3 class="publication__title"><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
-<p class="publication__authors">{% for author in paper.authors %}{% if author == 'Junjie Zhang' %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+<p class="publication__authors">{% for author in paper.authors %}{% if author == 'Junjie Zhang' %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if paper.equal_contributors contains author %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if paper.equal_contributors %} <span class="publication__equal">(* equal contribution)</span>{% endif %}</p>
 <p class="publication__venue">{{ paper.venue }}</p>
 <nav class="publication__links" aria-label="Resources for {{ paper.label }}">
 {% for link in paper.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
 <a href="{{ site.url }}{{ site.baseurl }}/assets/bib/{{ paper.id }}.bib">BibTeX</a>
 </nav>
+{% if paper.coverage %}
+<nav class="publication__coverage" aria-label="Articles and events in Chinese for {{ paper.label | escape }}">
+{% for item in paper.coverage %}
+<a href="{{ item.url | escape }}" lang="zh-Hans" hreflang="zh" title="{{ item.description | escape }} (in Chinese)"><i class="{% if item.url contains 'mp.weixin.qq.com' %}fab fa-weixin{% else %}fas fa-newspaper{% endif %}" aria-hidden="true"></i>{{ item.outlet | escape }} · {{ item.label | escape }}</a>
+{% endfor %}
+</nav>
+{% endif %}
 </div>
 </li>
 {% endfor %}

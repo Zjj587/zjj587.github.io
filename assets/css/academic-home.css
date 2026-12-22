@@ -168,6 +168,56 @@ html {
   text-decoration: none;
 }
 
+.publication__equal {
+  white-space: nowrap;
+  font-size: 0.95em;
+}
+
+.publication__coverage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.95rem;
+  margin-top: 0.44rem;
+  font-size: 0.82em;
+}
+
+.publication__coverage a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.5rem;
+  color: #1e6779;
+  text-decoration: none;
+}
+
+.publication__coverage a:hover,
+.publication__coverage a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.publication__coverage .fa-weixin {
+  color: #079653;
+  font-size: 1.12em;
+}
+
+html[data-theme="dark"] .publication__coverage a {
+  color: #a4e2ef;
+}
+
+html[data-theme="dark"] .publication__coverage .fa-weixin {
+  color: #73e8a9;
+}
+
+/* Keep the publication links clear of the theme's fixed footer. */
+body:has(.publication__coverage) {
+  padding-bottom: 0;
+}
+
+body:has(.publication__coverage) .page__footer {
+  position: static;
+}
+
 @media (max-width: 700px) {
   .publication {
     grid-template-columns: minmax(0, 1fr);
@@ -180,7 +230,8 @@ html {
     justify-self: start;
   }
 
-  .publication__links a {
+  .publication__links a,
+  .publication__coverage a {
     min-height: 2rem;
   }
 }
