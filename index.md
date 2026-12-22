@@ -43,7 +43,7 @@ I am actively seeking robotics research and engineering roles, PhD opportunities
 {% if paper.coverage %}
 <nav class="publication__coverage" aria-label="Articles and events in Chinese for {{ paper.label | escape }}">
 {% for item in paper.coverage %}
-<a href="{{ item.url | escape }}" lang="zh-Hans" hreflang="zh" title="{{ item.description | escape }} (in Chinese)"><i class="{% if item.url contains 'mp.weixin.qq.com' %}fab fa-weixin{% else %}fas fa-newspaper{% endif %}" aria-hidden="true"></i>{{ item.outlet | escape }} · {{ item.label | escape }}</a>
+<a href="{{ item.url | escape }}" lang="zh-Hans" hreflang="zh" title="{{ item.description | escape }} (in Chinese)">{% if item.logo %}<img class="publication__outlet-logo" src="{{ site.url }}{{ site.baseurl }}/assets/outlets/{{ item.logo }}.png" width="22" height="22" alt="">{% else %}<i class="fas fa-newspaper" aria-hidden="true"></i>{% endif %}{{ item.outlet | escape }} · {{ item.label | escape }}</a>
 {% endfor %}
 </nav>
 {% endif %}

@@ -196,17 +196,21 @@ html {
   text-underline-offset: 0.18em;
 }
 
-.publication__coverage .fa-weixin {
-  color: #079653;
-  font-size: 1.12em;
+.publication__coverage .publication__outlet-logo {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.publication__coverage .publication__outlet-logo[src$="/cv-life.png"] {
+  border-radius: 3px;
 }
 
 html[data-theme="dark"] .publication__coverage a {
   color: #a4e2ef;
-}
-
-html[data-theme="dark"] .publication__coverage .fa-weixin {
-  color: #73e8a9;
 }
 
 /* Keep the publication links clear of the theme's fixed footer. */
