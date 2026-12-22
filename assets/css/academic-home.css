@@ -176,12 +176,13 @@ html {
 .publication__coverage {
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 0.2rem 0.95rem;
   margin-top: 0.44rem;
   font-size: 0.82em;
 }
 
-.publication__coverage a {
+.publication__coverage :is(a, summary) {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
@@ -190,8 +191,35 @@ html {
   text-decoration: none;
 }
 
-.publication__coverage a:hover,
-.publication__coverage a:focus-visible {
+.publication__coverage summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.publication__coverage summary::-webkit-details-marker {
+  display: none;
+}
+
+.publication__coverage summary::after {
+  content: "";
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  width: 0.38em;
+  height: 0.38em;
+  transform: translateY(-0.1em) rotate(45deg);
+}
+
+.publication__coverage details[open] summary::after {
+  transform: translateY(0.1em) rotate(225deg);
+}
+
+.publication__coverage details a {
+  display: flex;
+  padding-left: 1.35em;
+}
+
+.publication__coverage :is(a, summary):hover,
+.publication__coverage :is(a, summary):focus-visible {
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
@@ -209,7 +237,7 @@ html {
   border-radius: 3px;
 }
 
-html[data-theme="dark"] .publication__coverage a {
+html[data-theme="dark"] .publication__coverage :is(a, summary) {
   color: #a4e2ef;
 }
 
@@ -235,7 +263,7 @@ body:has(.publication__coverage) .page__footer {
   }
 
   .publication__links a,
-  .publication__coverage a {
+  .publication__coverage :is(a, summary) {
     min-height: 2rem;
   }
 }

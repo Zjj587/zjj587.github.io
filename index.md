@@ -41,9 +41,18 @@ I am actively seeking robotics research and engineering roles, PhD opportunities
 <a href="{{ site.url }}{{ site.baseurl }}/assets/bib/{{ paper.id }}.bib">BibTeX</a>
 </nav>
 {% if paper.coverage %}
-<nav class="publication__coverage" aria-label="Articles and events in Chinese for {{ paper.label | escape }}">
+<nav class="publication__coverage" aria-label="Chinese media for {{ paper.label | escape }}">
 {% for item in paper.coverage %}
-<a href="{{ item.url | escape }}" lang="zh-Hans" hreflang="zh" title="{{ item.description | escape }} (in Chinese)">{% if item.logo %}<img class="publication__outlet-logo" src="{{ site.url }}{{ site.baseurl }}/assets/outlets/{{ item.logo }}.png" width="22" height="22" alt="">{% else %}<i class="fas fa-newspaper" aria-hidden="true"></i>{% endif %}{{ item.outlet | escape }} · {{ item.label | escape }}</a>
+{% if item.articles %}
+<details lang="zh-Hans">
+<summary><i class="fas fa-newspaper" aria-hidden="true"></i>{{ item.outlet | escape }}</summary>
+{% for article in item.articles %}
+<a href="{{ article.url | escape }}" hreflang="zh">{{ article.label | escape }}</a>
+{% endfor %}
+</details>
+{% else %}
+<a href="{{ item.url | escape }}" lang="zh-Hans" hreflang="zh" title="{{ item.description | escape }} (in Chinese)">{% if item.logo %}<img class="publication__outlet-logo" src="{{ site.url }}{{ site.baseurl }}/assets/outlets/{{ item.logo }}.png" width="22" height="22" alt="">{% else %}<i class="fas fa-newspaper" aria-hidden="true"></i>{% endif %}{{ item.outlet | escape }}</a>
+{% endif %}
 {% endfor %}
 </nav>
 {% endif %}
