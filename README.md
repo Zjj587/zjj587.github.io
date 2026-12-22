@@ -1,3 +1,14 @@
+# Junjie Zhang | Robotics research
+
+[Visit the academic website](https://zjj587.github.io/) for publications and
+project pages. For runnable tools, see the
+[robotics repositories](https://github.com/Zjj587?tab=repositories).
+
+This repository contains the site source. The Academic Pages template and its
+original setup notes are credited below.
+
+---
+
 # Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
