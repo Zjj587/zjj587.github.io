@@ -32,10 +32,10 @@
     - label: Project page
       url: https://nidar-web.github.io/
   coverage:
-    - outlet: 计算机视觉life
+    - outlet: cvlife
       logo: cv-life
-      label: 项目介绍
-      description: "NIDAR overview on 计算机视觉life"
+      label: 技术介绍
+      description: "NIDAR overview on cvlife"
       url: "https://mp.weixin.qq.com/s?__biz=MzIxOTczOTM4NA==&mid=2247624569&idx=1&sn=5e7698b79143259282fb1107f3a942f6"
     - outlet: 深蓝AI
       logo: shenlan-ai
@@ -100,7 +100,7 @@
       url: https://github.com/sjtuyinjie/M3DGR
   equal_contributors: [Deteng Zhang, Junjie Zhang]
   coverage:
-    - outlet: 计算机视觉life
+    - outlet: cvlife
       logo: cv-life
       label: 受邀分享预告
       description: "Announcement of my invited talk on Ground-Fusion++ and M3DGR"
